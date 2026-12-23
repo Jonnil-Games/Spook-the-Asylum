@@ -1,0 +1,10 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_juni_animation_viewer",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_juni_animation_viewer",
+  "parent":{"name":"Scripts","path":"folders/Scripts.yy",},
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,12 @@
+{
+  "$GMShader":"",
+  "%Name":"shd_juni_ink",
+  "name":"shd_juni_ink",
+  "parent":{
+    "name":"Shaders",
+    "path":"folders/Shaders.yy",
+  },
+  "resourceType":"GMShader",
+  "resourceVersion":"2.0",
+  "type":1,
+}
